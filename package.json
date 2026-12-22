@@ -43,7 +43,7 @@
   "devDependencies": {
     "@types/jest": "30.0.0",
     "@types/node": "26.6.12",
-    "@vercel/ncc": "0.44.1",
+    "@vercel/ncc": "0.45.1",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
